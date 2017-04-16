@@ -6,7 +6,7 @@ For general hashing purposes, `BLAKE2b()` is used with an output size of 32 byte
 
 #### 1.2  Key Derivation
 
-The KDF that is used is `Scrypt()` with an output size of 64 bytes.
+The KDF that is used is `Scrypt()`, with an output size of 64 bytes.
 
 The `N`, `r`, and `p` are user-set, but have a default value of `2^18`, `16`, and `1`, respectively. The amount of memory that this uses is `128 bytes × N × r`, which in our case is approximately 0.5 GB.
 
